@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Homes on Organização de Computadores</title>
+    <link>https://jp-guimaraes.github.io/slides_organizacao/home/</link>
+    <description>Recent content in Homes on Organização de Computadores</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="https://jp-guimaraes.github.io/slides_organizacao/home/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title></title>
+      <link>https://jp-guimaraes.github.io/slides_organizacao/home/01_intro/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://jp-guimaraes.github.io/slides_organizacao/home/01_intro/</guid>
+      <description>&lt;section data-shortcode-section&gt;&#xA;&lt;h1 id=&#34;objetivos&#34;&gt;Objetivos&lt;/h1&gt;&#xA;&lt;p&gt;Entender porque a disciplina se chama Organização e Montagem de Computadores&lt;/p&gt;&#xA;&#xA;&lt;/section&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://jp-guimaraes.github.io/slides_organizacao/home/02_00_x64/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://jp-guimaraes.github.io/slides_organizacao/home/02_00_x64/</guid>
+      <description>&lt;section data-shortcode-section&gt;&#xA;&lt;h1 id=&#34;x86&#34;&gt;x86&lt;/h1&gt;&#xA;&lt;p&gt;(1978) Intel 8086 - CPU de 16 bits&lt;/p&gt;&#xA;&lt;p&gt;(1980) Intel 8088 - Evolução do 8086 -&amp;gt; Escolhido para ser a CPU do IBM PC&lt;/p&gt;&#xA;&lt;p&gt;Sucesso do IBM-PC: Clones!&lt;/p&gt;&#xA;&lt;p&gt;(1982) Intel 80286 (8088 mais rápido)&lt;/p&gt;&#xA;&lt;p&gt;(1985) Intel 80386 - CPU de 32 bits &lt;strong&gt;retrocompatibidade até o 8080&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;(1989) Intel 80486 (80386 mais rápido)&#xA;- Introdução da memória cache&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h1 id=&#34;pentium&#34;&gt;Pentium&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Evolução do 486&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Dois pipelines&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Pentium Pro, Pentium II, Pentium III, Pentium Dual Core&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://jp-guimaraes.github.io/slides_organizacao/home/02_01_risc/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://jp-guimaraes.github.io/slides_organizacao/home/02_01_risc/</guid>
+      <description>&lt;section data-shortcode-section&gt;&#xA;&lt;h1 id=&#34;arm&#34;&gt;ARM&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Surgiu como concorrente ao IBM-PC (empresa Acorn)&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Radicalmente diferente dos processadores x86: Arquitetura RISC (Berkeley)&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Acorn RISC Machine (ARM)&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;h1 id=&#34;vantagens&#34;&gt;Vantagens&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Menor consumo energético (aplicado a dispositivos móveis)&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://raw.githubusercontent.com/jp-guimaraes/orgman_slides_intro/main/images/nvidia_tegra2.png&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;Macbook Air 2021, Macbook Pro&lt;/p&gt;&#xA;&lt;p&gt;CPU M1 (Silicon)&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://tecnoblog.net/383571/macbook-air-com-apple-silicon-e-mais-rapido-que-macbook-pro-com-intel/&#34;&gt;Leitura recomendada&lt;/a&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h1 id=&#34;arquitetura-avr&#34;&gt;Arquitetura AVR&lt;/h1&gt;&#xA;&lt;p&gt;CPU RISC&lt;/p&gt;&#xA;&lt;p&gt;Computador num chip - Microcontroladoress&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;Atmega&lt;/p&gt;&#xA;&lt;p&gt;Microchip&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h1 id=&#34;arduino&#34;&gt;Arduino&lt;/h1&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&#xA;&lt;/section&gt;</description>
+    </item>
+    <item>
+      <title></title>
+      <link>https://jp-guimaraes.github.io/slides_organizacao/home/02_02_arquiteturas/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://jp-guimaraes.github.io/slides_organizacao/home/02_02_arquiteturas/</guid>
+      <description>&lt;section data-shortcode-section&gt;&#xA;&lt;h1 id=&#34;arquiteturas&#34;&gt;Arquiteturas&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;x86&lt;/li&gt;&#xA;&lt;li&gt;ARM&lt;/li&gt;&#xA;&lt;li&gt;AVR&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Por que é necessário conhecer algumas arquiteturas atuais?&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;x86, ARM ou AVR?&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Arduino_Duemilanove_0509.JPG/440px-Arduino_Duemilanove_0509.JPG&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;x86, ARM ou AVR?&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://mundoconectado.com.br/uploads/chamadas/chamada-dell-xps-13.jpg&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;x86, ARM ou AVR?&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Raspberry_Pi_4_Model_B_-_Side.jpg/1200px-Raspberry_Pi_4_Model_B_-_Side.jpg&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h1 id=&#34;solução-de-problemas&#34;&gt;Solução de problemas&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Técnico em informática&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Ementa: Especificação de componentes de informática&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Seleção de hardware/software para solução de problemas gerais&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h1 id=&#34;linhas-de-arquiteturas-de-computadores&#34;&gt;Linhas de arquiteturas de computadores&lt;/h1&gt;&#xA;&lt;p&gt;RISC vs CISC&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;Análise em termos de produtos&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;p&gt;Conjunto 1: Raspberry pi 2(Cortex-A7), Samsung Galaxy Note 10 (Snapdragon 855), Arduino Uno (Atmega328)&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
